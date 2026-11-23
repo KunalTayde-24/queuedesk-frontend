@@ -2,6 +2,7 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
+import { useEffect, useState } from 'react';
 import clsx from 'clsx';
 
 const ITEMS = [
@@ -19,10 +20,19 @@ const ITEMS = [
 
 export function AdminSectionNav() {
   const pathname = usePathname();
+  // The queue account has no Events section.
+  const [role, setRole] = useState<string | null>(null);
+  useEffect(() => {
+    fetch('/api/auth/session', { cache: 'no-store' })
+      .then((r) => r.json())
+      .then((s: { role?: string | null }) => setRole(s.role ?? null))
+      .catch(() => undefined);
+  }, []);
+  const items = role === 'QUEUE' ? ITEMS.filter((i) => i.href === '/admin/dashboard') : ITEMS;
 
   return (
     <nav aria-label="Admin sections" className="mb-5 flex w-full flex-wrap gap-1 rounded-xl bg-violet-soft p-1">
-      {ITEMS.map((item) => {
+      {items.map((item) => {
         const active = item.match(pathname);
         return (
           <Link
