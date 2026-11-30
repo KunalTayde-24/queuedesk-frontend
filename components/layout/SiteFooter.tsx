@@ -13,6 +13,7 @@ const EXPLORE = [
 const VISITORS = [
   { href: '/#how-it-works', label: 'How it works' },
   { href: '/#upcoming-heading', label: 'Upcoming events' },
+  { href: '/donate', label: 'Donate' },
   { href: '/about', label: 'About & contact' },
   { href: '/terms', label: 'Terms & Conditions' },
 ];

@@ -121,12 +121,12 @@ export default function AboutPage() {
               </dl>
 
               <div className="mt-6 flex flex-col items-center gap-4 border-t border-line pt-6">
-                <a
-                  href="#paynow-qr"
+                <Link
+                  href="/donate"
                   className="inline-flex min-h-11 w-full items-center justify-center rounded-xl bg-violet px-5 text-center text-sm font-bold text-white transition-colors hover:bg-violet-dark focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber focus-visible:ring-offset-2 focus-visible:ring-offset-card sm:w-auto"
                 >
                   Make an Offering / Contribute
-                </a>
+                </Link>
 
                 <figure id="paynow-qr" className="scroll-mt-24 rounded-xl border border-line bg-white p-3">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
