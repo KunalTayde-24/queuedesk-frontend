@@ -128,22 +128,6 @@ export default function AboutPage() {
                   Make an Offering / Contribute
                 </Link>
 
-                <figure id="paynow-qr" className="scroll-mt-24 rounded-xl border border-line bg-white p-3">
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img
-                    src="/images/paynow-qr.jpeg"
-                    alt={`PayNow QR code for ${ORG.name}`}
-                    width={220}
-                    height={220}
-                    className="mx-auto h-[220px] w-[220px] max-w-full"
-                  />
-                  <figcaption className="mt-2 text-center text-[12px] leading-5 text-muted">
-                    PayNow &middot; {ORG.name}
-                    <br />
-                    UEN {ORG.uen}
-                  </figcaption>
-                </figure>
-
                 <p className="max-w-[48ch] text-center text-sm italic leading-6 text-muted">
                   With deep gratitude for your support in keeping the light of the tradition burning.
                 </p>

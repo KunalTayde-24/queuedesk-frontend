@@ -182,7 +182,7 @@ export function DonateForm() {
         <p className="text-lg font-bold text-violet-dark">Thank you for your donation!</p>
         <p className="max-w-[44ch] text-sm leading-6 text-ink">
           {needsDetails
-            ? 'A receipt link will be sent to your WhatsApp shortly.'
+            ? 'We will verify your payment, then send your receipt link to your WhatsApp.'
             : 'Your anonymous donation has been recorded. No receipt is sent for anonymous donations.'}
         </p>
         <Button type="button" onClick={reset}>

@@ -16,6 +16,11 @@ const ITEMS = [
     label: 'Events',
     match: (path: string) => path.startsWith('/admin/dashboard/events'),
   },
+  {
+    href: '/admin/dashboard/donations',
+    label: 'Donations',
+    match: (path: string) => path.startsWith('/admin/dashboard/donations'),
+  },
 ];
 
 export function AdminSectionNav() {
